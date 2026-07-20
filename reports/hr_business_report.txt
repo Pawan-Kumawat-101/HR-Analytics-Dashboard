@@ -1,0 +1,24 @@
+
+=========================================
+HR ANALYTICS REPORT
+=========================================
+
+Total Employees : 1470
+
+Attrition Rate : 16.12 %
+
+Average Salary : ₹6,502.93
+
+Average Age : 36.92
+
+=========================================
+
+Department Wise Employees
+
+Department
+Research & Development    961
+Sales                     446
+Human Resources            63
+dtype: int64
+
+=========================================
