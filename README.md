@@ -82,4 +82,4 @@ streamlit run src/dashboard.py
 
 B.Tech CSE
 
-Python | Data Analytics | SQL | Power BI | Streamlit
+Python | Data Analytics | SQL | Streamlit
